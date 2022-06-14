@@ -11,7 +11,7 @@ First look thru ‘sudo raspi-config’ and enable certain settings
         2. use the legacy encryption (id_rsa)
             1. ssh-keygen -t rsa -b 4096 -C "[your_email@example.com](mailto:your_email@example.com)”
     3. add the key to the repo by logging into GitHub on the pi or using pastebin
-3. pdf
+3. Clone github repository
     1. Manually add credentials.py file
 4. Show Raspbian Pi Desktop on startup
     1. https://github.com/libretro/ludo/issues/383 - followed this to update the kernel (didn’t have to change /boot/config.txt)
